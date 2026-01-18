@@ -1,0 +1,17 @@
+# Skompilowane klasy
+*.class
+
+# Logi i pliki tymczasowe
+*.log
+*.ctxt
+
+# Pliki IntelliJ (nie chcemy ich w repo)
+.idea/
+*.iml
+*.iws
+/out/
+/target/
+
+# Systemowe
+.DS_Store
+Thumbs.db
